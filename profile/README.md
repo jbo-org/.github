@@ -20,9 +20,9 @@ Our objective is not to eliminate formal syntax. It is to make formal syntax a n
 
 | Project | Description |
 | :--- | :--- |
-| <img src="https://raw.githubusercontent.com/jbo-org/.github/main/icons/jbocc.svg" width="48" alt=""> **[jbocc](https://github.com/jbo-org/jbocc)** | The JBO compiler and runtime. Multilingual input, explicit typing, native compilation and portable execution. |
-| <img src="https://raw.githubusercontent.com/jbo-org/.github/main/icons/jbopm.svg" width="48" alt=""> **[jbopm](https://github.com/jbo-org/jbopm)** | A planned decentralized, cross-platform, Git-aware development package manager. |
-| <img src="https://raw.githubusercontent.com/jbo-org/.github/main/icons/jboedit.svg" width="48" alt=""> **[jboedit](https://github.com/jbo-org/jboedit)** | The JBO development environment, with an interactive browser editor and a planned native JBO implementation using OpenGL. |
+| <img src="https://raw.githubusercontent.com/jbo-org/.github/main/icons/jbocc.svg" width="48" alt=""> **[compiler](https://github.com/jbo-org/compiler)** | `jbocc`, the JBO/Lojban compiler. Multilingual input, explicit typing, native, WebAssembly and bare-metal compilation across dozens of targets. |
+| <img src="https://raw.githubusercontent.com/jbo-org/.github/main/icons/graphics.svg" width="48" alt=""> **[graphics](https://github.com/jbo-org/graphics)** | A cross-platform OpenGL interface for JBO, written in pure JBO: desktop (GLFW3 + OpenGL 3.3), Android/Linux (OpenGL ES 2.0) and browser (WebGL). |
+| <img src="https://raw.githubusercontent.com/jbo-org/.github/main/icons/commune.svg" width="48" alt=""> **[commune](https://github.com/jbo-org/commune)** | A multi-agent orchestration tool. |
 
 ## Engineering principles
 
