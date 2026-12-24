@@ -59,6 +59,6 @@ The ecosystem is under active development. Interfaces and repository locations m
 ---
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/jbo-org/.github/main/icons/predicate.svg" width="48" alt="The Predicate">
+  <img src="https://raw.githubusercontent.com/jbo-org/.github/main/icons/jbo-org.svg" width="48" alt="jbo-org">
   <p><em>One language. Explicit meaning. No unnecessary machinery.</em></p>
 </div>
